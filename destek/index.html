@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101812">
+  <meta name="description" content="Closed Testing e-Company'nin proje geliştirme hedefleri, yol haritası ve destek başvuruları için kurumsal proje sayfası.">
+  <title>Projeler ve Destek | Closed Testing e-Company</title>
+  <style>
+    :root{--ink:#f4f4e9;--muted:#b8c0b3;--bg:#101812;--panel:#19241b;--line:#344334;--lime:#c7f36b;--orange:#ff9a6a;--serif:Georgia,'Times New Roman',serif;--sans:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 var(--sans)}a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-offset:4px}.wrap{width:min(1120px,calc(100% - 48px));margin:auto}.topbar{display:flex;justify-content:space-between;align-items:center;padding:25px 0;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:700;letter-spacing:-.02em}.mark{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:var(--lime);color:var(--bg);font-weight:900}.topbar nav{display:flex;gap:26px;color:var(--muted);font-size:14px}.topbar nav a{text-decoration:none}.topbar nav a:hover{color:var(--lime)}.hero{padding:90px 0 78px;max-width:880px}.eyebrow{display:flex;align-items:center;gap:10px;color:var(--lime);font-size:12px;text-transform:uppercase;letter-spacing:.16em;font-weight:800}.eyebrow:before{content:'';width:24px;height:1px;background:currentColor}h1,h2,h3,p{margin-top:0}h1{font:clamp(48px,8vw,88px)/.98 var(--serif);letter-spacing:-.055em;margin:27px 0 25px;max-width:850px}h1 em{color:var(--lime);font-weight:400}.lead{font-size:19px;color:var(--muted);max-width:680px}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}.button{padding:13px 19px;border-radius:999px;background:var(--lime);color:#172011;text-decoration:none;font-weight:800;font-size:14px}.button.secondary{background:transparent;border:1px solid var(--line);color:var(--ink)}.button:hover{transform:translateY(-2px)}.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:20px;overflow:hidden;margin:0 0 100px}.fact{background:var(--panel);padding:22px 25px}.fact strong{display:block;color:var(--lime);font:26px var(--serif);margin-bottom:5px}.fact span{font-size:13px;color:var(--muted)}section{padding:0 0 98px;scroll-margin-top:30px}.section-head{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:end;margin-bottom:30px}.section-head h2{font:clamp(34px,5vw,52px)/1.05 var(--serif);letter-spacing:-.035em;margin:16px 0 0}.section-head p{color:var(--muted);margin:0}.project{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;padding:34px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(130deg,#1b281c,#151e17)}.project-label{color:var(--lime);font-size:12px;letter-spacing:.13em;text-transform:uppercase;font-weight:800}.project h3{font:32px/1.1 var(--serif);margin:12px 0}.project p{color:var(--muted)}.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.tag{border:1px solid var(--line);border-radius:30px;padding:5px 10px;color:#d6dfd0;font-size:12px}.project-side{padding:22px;background:#111a13;border-radius:16px}.project-side h4{margin:0 0 13px;color:var(--lime);font-size:13px;text-transform:uppercase;letter-spacing:.1em}.project-side ul{margin:0;padding-left:18px;color:var(--muted)}.project-side li+li{margin-top:8px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{padding:23px;border:1px solid var(--line);border-radius:18px;background:var(--panel)}.card .num{font:24px var(--serif);color:var(--orange)}.card h3{font-size:17px;margin:13px 0 8px}.card p{color:var(--muted);font-size:14px;margin:0}.roadmap{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}.step{padding:19px 20px 0 0;position:relative}.step:before{content:'';position:absolute;top:-5px;left:0;width:9px;height:9px;border-radius:50%;background:var(--lime)}.step small{color:var(--lime);font-size:11px;letter-spacing:.1em;text-transform:uppercase}.step h3{font-size:16px;margin:9px 0}.step p{font-size:13px;color:var(--muted)}.note{border-left:2px solid var(--lime);padding:5px 0 5px 20px;color:var(--muted);max-width:760px}.cta{padding:40px;border-radius:24px;background:var(--lime);color:#172011;display:flex;justify-content:space-between;align-items:center;gap:30px}.cta h2{font:clamp(31px,4vw,44px)/1.05 var(--serif);margin:0 0 8px}.cta p{margin:0;max-width:600px;color:#36442b}.cta .button{background:#172011;color:var(--ink);white-space:nowrap}footer{border-top:1px solid var(--line);padding:25px 0 38px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:20px}footer a{color:var(--ink)}
+    @media(max-width:760px){.topbar nav{gap:12px;font-size:12px}.topbar nav a:nth-child(2){display:none}.hero{padding:65px 0 55px}.facts{grid-template-columns:1fr;margin-bottom:75px}.fact{padding:17px 21px}.section-head,.project{grid-template-columns:1fr;gap:18px}.grid{grid-template-columns:1fr}.roadmap{grid-template-columns:1fr 1fr;row-gap:22px}.cta{display:block;padding:30px}.cta .button{display:inline-block;margin-top:20px}footer{display:block}footer span{display:block;margin-top:8px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
+</head>
+<body>
+  <header class="wrap topbar">
+    <a class="brand" href="#top"><span class="mark">CT</span><span>Closed Testing<br>e-Company</span></a>
+    <nav aria-label="Ana menü"><a href="#projeler">Projeler</a><a href="#yol-haritasi">Yol haritası</a><a href="#destek">Destek başvurusu</a></nav>
+  </header>
+  <main id="top" class="wrap">
+    <div class="hero">
+      <div class="eyebrow">Proje portföyü · 2026</div>
+      <h1>Fikirleri güvenilir<br><em>dijital ürünlere</em> dönüştürüyoruz.</h1>
+      <p class="lead">Avrupa merkezli ekibimiz; Android uygulamalarının test, kalite ve güvenlik süreçlerini geliştiriyor. Bu sayfa, yürüttüğümüz çalışmaları ve gelecekteki proje destek başvurularımızı açık biçimde sunmak için hazırlandı.</p>
+      <div class="actions"><a class="button" href="#projeler">Projeleri keşfet <span aria-hidden="true">↓</span></a><a class="button secondary" href="https://closedtestingplyveri14.com/">Hizmetlerimizi incele ↗</a></div>
+    </div>
+    <div class="facts" aria-label="Kurumsal bilgiler">
+      <div class="fact"><strong>Litvanya · AB</strong><span>Avrupa Birliği merkezli çalışma</span></div>
+      <div class="fact"><strong>Android &amp; Google Play</strong><span>Kapalı test ve ürün kalite güvencesi</span></div>
+      <div class="fact"><strong>Şeffaf geliştirme</strong><span>Ölçülebilir hedefler ve raporlama</span></div>
+    </div>
+
+    <section id="projeler">
+      <div class="section-head"><div><div class="eyebrow">01 · Odak projesi</div><h2>Mobil uygulamalar için güvenilir test altyapısı</h2></div><p>Bağımsız geliştiricilerin ve küçük ekiplerin, uygulamalarını gerçek kullanıcı koşullarında doğrulamasına yardımcı olan erişilebilir bir kalite güvence süreci kuruyoruz.</p></div>
+      <article class="project">
+        <div><div class="project-label">Geliştirme aşamasında · Sürekli iyileştirme</div><h3>Android QA &amp; Closed Testing Programı</h3><p>Google Play kapalı test süreçlerini; test planlaması, katılımcı koordinasyonu, hata raporlama ve yayın öncesi güvenlik kontrolleriyle bir araya getiren hizmet programı.</p><div class="tags"><span class="tag">Android QA</span><span class="tag">Kapalı test</span><span class="tag">Erişilebilir teknoloji</span><span class="tag">Güvenlik farkındalığı</span></div></div>
+        <div class="project-side"><h4>Hedeflenen çıktılar</h4><ul><li>Tekrarlanabilir ve belgelenmiş test senaryoları</li><li>Geliştiriciler için anlaşılır hata ve iyileştirme raporları</li><li>Uygulama kalitesi ve kullanıcı deneyiminde ölçülebilir gelişim</li><li>Gizlilik ve güvenlik ilkelerini gözeten çalışma akışı</li></ul></div>
+      </article>
+    </section>
+
+    <section id="etki">
+      <div class="section-head"><div><div class="eyebrow">02 · Neden bu çalışma?</div><h2>Kalite güvencesini daha erişilebilir kılmak</h2></div><p>Erken aşama ekipler çoğu zaman düzenli test kapasitesi ve yayın öncesi geri bildirim kaynaklarına ulaşmakta zorlanıyor. Program, bu boşluğu yalın araçlarla azaltmayı hedefliyor.</p></div>
+      <div class="grid">
+        <article class="card"><span class="num">A</span><h3>Ürün kalitesi</h3><p>Gerçek kullanım senaryolarından erken geri bildirim alıp sorunları yayın öncesinde görünür kılmak.</p></article>
+        <article class="card"><span class="num">B</span><h3>Geliştirici kapasitesi</h3><p>Küçük ekiplerin test süreçlerini planlamasına ve bulguları önceliklendirmesine destek olmak.</p></article>
+        <article class="card"><span class="num">C</span><h3>Sorumlu teknoloji</h3><p>Gizlilik, güvenlik ve erişilebilirlik konularını ürün geliştirme döngüsüne dahil etmek.</p></article>
+      </div>
+    </section>
+
+    <section id="yol-haritasi">
+      <div class="section-head"><div><div class="eyebrow">03 · Yol haritası</div><h2>Planlı ilerleme, açık çıktılar</h2></div><p>Takvim ve kapsam, destek programının koşullarına ve proje ortaklarıyla yapılacak ihtiyaç değerlendirmesine göre netleştirilecektir.</p></div>
+      <div class="roadmap">
+        <article class="step"><small>Aşama 01</small><h3>İhtiyaç analizi</h3><p>Hedef geliştirici grupları, test ihtiyaçları ve başarı göstergeleri belirlenir.</p></article>
+        <article class="step"><small>Aşama 02</small><h3>Pilot tasarımı</h3><p>Test akışları, raporlama şablonları ve gizlilik süreçleri hazırlanır.</p></article>
+        <article class="step"><small>Aşama 03</small><h3>Uygulama</h3><p>Seçilen uygulamalarla pilot yürütülür; bulgular ve iyileştirmeler kaydedilir.</p></article>
+        <article class="step"><small>Aşama 04</small><h3>Değerlendirme</h3><p>Sonuçlar ölçülür, öğrenimler paylaşılır ve devam planı hazırlanır.</p></article>
+      </div>
+    </section>
+
+    <section id="destek">
+      <div class="section-head"><div><div class="eyebrow">04 · Destek yaklaşımı</div><h2>İhtiyaca uygun ortaklıklar</h2></div><p>Uygun çağrılara; proje kapsamı, çalışma planı, bütçe, beklenen etki ve raporlama göstergeleri çağrı gerekliliklerine göre hazırlanarak başvurulması hedefleniyor.</p></div>
+      <p class="note">Bu sayfadaki proje tanımı bir geliştirme hedefini anlatır; henüz sonuçlanmamış faaliyetler, alınmış destekler veya doğrulanmış etki verileri olarak değerlendirilmemelidir. Yeni bilgiler ve ölçülebilir sonuçlar elde edildikçe sayfa güncellenecektir.</p>
+    </section>
+
+    <div class="cta"><div><h2>Birlikte geliştirelim.</h2><p>Proje ortaklığı, destek çağrıları veya çalışma yöntemimiz hakkında bilgi almak için bize ulaşın.</p></div><a class="button" href="https://closedtestingplyveri14.com/">İletişim ve hizmetler ↗</a></div>
+  </main>
+  <footer class="wrap"><span>© 2026 Closed Testing e-Company · Proje ve destek sayfası</span><span><a href="https://closedtestingplyveri14.com/">Ana web sitesi</a> · <a href="https://github.com/emre434343/emre434343.github.io">GitHub</a></span></footer>
+</body>
+</html>
+
